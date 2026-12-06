@@ -45,3 +45,74 @@
 
 ---
 <h2>Punteros</h2>
+
+<h3>1. Definición de Puntero y Dirección de Memoria</h3>
+<ul>
+  <li>
+    <strong>Dirección de memoria:</strong> Es la zona de memoria donde se guarda el valor de una variable. En tus apuntes aparece referido como <em>"punteo"</em> (puntero).
+  </li>
+  <li>
+    <strong>Puntero:</strong> Es una variable que contiene una dirección de memoria (por ejemplo, la dirección de otra variable).
+  </li>
+  <li>
+    <strong>Cuidado al programar:</strong> Los punteros permiten trabajar directamente en la memoria de la computadora. Hay que tener mucho cuidado porque, si falla la validación o el vaciado del <em>buffer</em>, puede generarse <em>"basura"</em> en segundo plano y comprometer zonas críticas como el sector cero del disco.
+  </li>
+</ul>
+
+<h3>2. Operadores y su Significado</h3>
+<ul>
+  <li>
+    <strong>Asterisco (<code>*</code> o <em>"atritico"</em>):</strong> Significa <em>"en la dirección de"</em>. Cumple una doble función: declarar una variable puntero y acceder al contenido almacenado en esa dirección de memoria (por ejemplo, <var>*P</var>).
+  </li>
+  <li>
+    <strong>Ampersand (<code>&amp;</code> o <em>"Aperson"</em> / <em>"Aferson"</em> / <em>"A B"</em>):</strong> Significa <em>"dirección de"</em>. Colocado delante de una variable normal, devuelve la dirección de memoria donde está guardada dicha variable.
+  </li>
+</ul>
+
+<h3>3. Reglas de Uso de un Puntero</h3>
+<p>Reglas dictadas en clase para trabajar con punteros:</p>
+<ol>
+  <li>El símbolo asterisco (<code>*</code>) se usa para definir un tipo de puntero.</li>
+  <li>El símbolo asterisco (<code>*</code>) se usa para acceder al valor que guarda un puntero.</li>
+  <li>Cuando un parámetro es de entrada/salida en el prototipo y cabecera de una función, se indica como puntero poniendo un asterisco delante de la variable.</li>
+  <li>En el cuerpo de la función, los argumentos que son punteros/referencias se usan con un asterisco delante.</li>
+  <li>Los asteriscos se emplean principalmente en las funciones.</li>
+  <li>El símbolo <code>&amp;</code> (<em>"Aperson"</em>) se usa para indicar la dirección de una variable.</li>
+  <li>El símbolo <code>&amp;</code> se usa en la invocación de funciones delante de los parámetros de entrada/salida.</li>
+  <li>El <code>&amp;</code> (<em>"Aperson"</em>) se utiliza principalmente en el programa principal (<code>main</code>).</li>
+</ol>
+<p>
+  <strong>En resumen:</strong> Los punteros (<code>*</code>) se usan en funciones y el operador de dirección (<code>&amp;</code>) en el programa principal.
+</p>
+
+<h3>4. Declaración y Espacio en Memoria</h3>
+<p>
+  Las variables de tipo puntero se declaran con el formato: <code>Tipo *nombre_variable</code>.
+</p>
+<ul>
+  <li>
+    <strong>Ejemplos de declaración:</strong> <code>char *M</code>, <code>int *N</code> y <code>float *P</code>.
+  </li>
+  <li>
+    <strong>Aclaración importante:</strong> En <code>char *M</code>, <code>int *N</code> y <code>float *P</code>, el tipo base indica el tipo de dato al que apunta el puntero, no que el puntero en sí sea un <code>char</code>, <code>int</code> o <code>float</code> (su tamaño propio depende de la arquitectura, por ejemplo 32 o 64 bits).
+  </li>
+  <li>
+    <strong>Espacio según el tipo:</strong> En los apuntes se menciona el tamaño del dato apuntado en bytes (por ejemplo, 1 byte para <code>char</code>, 2 bytes para <code>int</code> en arquitecturas de 16 bits, y 4 bytes para <code>float</code>; también se comentó el uso de <code>float</code> y <code>double</code> con lógica similar).
+  </li>
+</ul>
+
+<h3>5. Ejemplos Prácticos</h3>
+<ul>
+  <li>
+    <strong>Direccionamiento en memoria:</strong> Si en la dirección <code>1388</code> se guarda el valor <code>1393</code>, y en la dirección <code>1393</code> está el dato real, el puntero en <code>1388</code> apunta al dato guardado en <code>1393</code>.
+  </li>
+  <li>
+    <strong>Asignación indirecta:</strong> Tras declarar las variables, hacer <code>*P = M</code> guarda el valor de <var>M</var> en la dirección de memoria apuntada por <var>P</var>, logrando de forma indirecta lo que en asignación directa sería algo como <code>int valor = 100;</code>.
+  </li>
+  <li>
+    <strong>Visualización con <code>%p</code> (Porcentaje P):</strong> Especificador de formato en funciones como <code>printf</code> para mostrar direcciones de memoria en hexadecimal (por ejemplo, la dirección almacenada por un puntero).
+  </li>
+  <li>
+    <strong>Uso de <code>%n</code> (Porcentaje N):</strong> Especificador de formato en <code>printf</code> que guarda en la variable puntero indicada la cantidad de caracteres escritos hasta ese punto en la salida (por ejemplo, al imprimir una frase como <em>"se han escrito 11 caracteres"</em>).
+  </li>
+</ul>
