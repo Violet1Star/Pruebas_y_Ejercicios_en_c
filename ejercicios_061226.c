@@ -64,5 +64,10 @@ int main(void) {
         printf("\n");
     }
 
+#ifdef _WIN32
+        printf("\nPresiona Enter para cerrar...");
+        getchar();
+#endif
+
     return 0;
 }

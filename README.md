@@ -1,5 +1,10 @@
 <h1>Conceptos de Programación en C</h1>
 
+<h2>Compilar y ejecutar desde VS Code</h2>
+<ul>
+  <li><strong>Windows:</strong> Instala GCC y GDB (por ejemplo, con MinGW-w64 o MSYS2) y agrega sus carpetas <code>bin</code> al <code>PATH</code>. Usa <kbd>F5</kbd> para compilar el archivo activo como <code>.exe</code> e iniciar la depuración.</li>
+  <li><strong>Linux:</strong> Instala <code>gcc</code>, <code>gdb</code> y <code>konsole</code>. Usa <kbd>F5</kbd> para depurar, o ejecuta la tarea <strong>Compilar y ejecutar en Konsole</strong> desde la paleta de tareas.</li>
+</ul>
 
 <h2>Recursividad</h2>
 
